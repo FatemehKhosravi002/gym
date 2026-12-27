@@ -1,6 +1,39 @@
-# Gym Program Builder
+<div align="center">
 
-Complete, production-ready web application for gym coaches in Iran to build bodybuilding programs.
+# 🏋️ Gym Program Builder
+
+### برنامه‌ساز باشگاه، برای مربی‌های واقعی
+
+*A Persian, right-to-left home for gym coaches and their athletes.*
+
+</div>
+
+---
+
+I built this for real gym coaches in Iran — people who write bodybuilding programs for their athletes every week, often on paper, often in a hurry between two sets ((:
+
+So this app speaks their language, literally: **Persian UI, RTL layout, Vazirmatn font, Jalali dates.** A coach builds a program one day at a time, picks from ~300 seeded exercises, and shares it with the athlete through a public read-only link or a clean **PDF** — no account needed for the athlete to just look at their program.
+
+## ✦ What it does
+
+- 🔐 Coach accounts with JWT login (with an approval step, so not just anyone walks in)
+- 🏃 Athlete management, each athlete with a unique code
+- 📚 An exercise library with categories — ~300 common Iranian gym exercises included
+- 🗓️ A program builder wizard, one day at a time, the way coaches actually think
+- ⚠️ Duplicate-exercise detection, before the program gets silly
+- 🔗 Public shareable read-only links for athletes
+- 🖨️ PDF export with proper Persian fonts (WeasyPrint)
+- 📱 PWA support, because the gym floor is a phone place, not a desk place
+
+## ✦ Tech stack
+
+- **Frontend:** React + Vite + TypeScript + Tailwind CSS, PWA
+- **Backend:** Django + Django REST Framework, PostgreSQL, JWT (SimpleJWT)
+- **Persian-first:** fa-IR, RTL, Vazirmatn, Jalali dates
+- **PDF:** WeasyPrint
+- **Deployment:** Docker + docker-compose, nginx, Let's Encrypt
+
+---
 
 ## Tech Stack
 - Backend: Django + DRF, PostgreSQL, JWT (SimpleJWT)
@@ -109,3 +142,11 @@ docker compose -f docker-compose.prod.yml exec backend python manage.py createsu
 
 Then approve the admin account (`role='admin'`, `is_approved=True`) - see step 7 of the runbook,
 otherwise the API login is rejected.
+
+---
+
+<div align="center">
+
+Made with 🏋️ by [Bahar](https://github.com/FatemehKhosravi002) — *one program, one athlete, one day at a time.*
+
+</div>
